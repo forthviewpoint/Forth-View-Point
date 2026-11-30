@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+ 
+<title>The Fourth Viewpoint (Bolshevik-Leninists) | Charter</title>
+ 
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ 
+html {
+    scroll-behavior: smooth;
+}
+ 
+body {
+    background-color: #650909;
+    color: #f0d58a;
+    font-family: "Times New Roman", Georgia, serif;
+    min-height: 100vh;
+}
+ 
+/* Header */
+ 
+header {
+    text-align: center;
+    padding: 65px 20px 30px;
+}
+ 
+.newspaper-title {
+    color: #d9b45b;
+    font-size: clamp(30px, 5vw, 60px);
+    font-weight: bold;
+    letter-spacing: 2px;
+    line-height: 1.2;
+    max-width: 1000px;
+    margin: 0 auto;
+    text-wrap: balance;
+}
+ 
+.subtitle {
+    color: #d9b45b;
+    font-size: 14px;
+    letter-spacing: 4px;
+    margin-top: 18px;
+    text-transform: uppercase;
+}
+ 
+.gold-line {
+    width: 85%;
+    max-width: 1100px;
+    height: 2px;
+    background-color: #c6a04b;
+    margin: 30px auto;
+}
+ 
+/* Main */
+ 
+main {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px 35px;
+}
+ 
+.page-heading {
+    text-align: center;
+    color: #d9b45b;
+    font-size: 34px;
+    letter-spacing: 2px;
+    margin-bottom: 40px;
+}
+ 
+/* Table of contents */
+ 
+.toc {
+    border-top: 1px solid #c6a04b;
+    border-bottom: 1px solid #c6a04b;
+    padding: 28px 10px;
+    margin-bottom: 60px;
+}
+ 
+.toc h2 {
+    text-align: center;
+    color: #d9b45b;
+    font-size: 22px;
+    letter-spacing: 6px;
+    text-transform: uppercase;
+    margin-bottom: 22px;
+}
+ 
+.toc ol {
+    list-style: none;
+    max-width: 640px;
+    margin: 0 auto;
+}
+ 
+.toc li {
+    display: flex;
+    align-items: baseline;
+    font-size: 20px;
+    line-height: 1.5;
+    padding: 6px 0;
+}
+ 
+.toc li .num {
+    width: 3.2em;
+    flex-shrink: 0;
+    color: #c6a04b;
+}
+ 
+.toc li .name {
+    white-space: nowrap;
+}
+ 
+.toc li .dots {
+    flex: 1;
+    border-bottom: 1px dotted #c6a04b;
+    margin: 0 10px;
+    transform: translateY(-4px);
+    min-width: 20px;
+}
+ 
+.toc li .range {
+    color: #c6a04b;
+    font-size: 17px;
+    white-space: nowrap;
+}
+ 
+/* Chapters */
+ 
+.chapter {
+    margin-bottom: 55px;
+    scroll-margin-top: 20px;
+}
+ 
+.chapter-title {
+    text-align: center;
+    color: #d9b45b;
+    font-size: 26px;
+    letter-spacing: 1px;
+    margin-bottom: 28px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid #c6a04b;
+}
+ 
+.chapter-title .num {
+    display: block;
+    font-size: 14px;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    color: #c6a04b;
+    margin-bottom: 6px;
+}
+ 
+/* Articles */
+ 
+.article {
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    gap: 18px;
+    margin-bottom: 20px;
+}
+ 
+.article-no {
+    color: #d9b45b;
+    font-weight: bold;
+    font-size: 19px;
+    line-height: 1.8;
+    white-space: nowrap;
+}
+ 
+.article-text {
+    color: #e8d5ad;
+    font-size: 20px;
+    line-height: 1.8;
+    text-align: left;
+    overflow-wrap: break-word;
+}
+ 
+/* Back to top */
+ 
+.back {
+    text-align: right;
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+ 
+/* Links */
+ 
+a {
+    color: #d9b45b;
+    text-decoration: none;
+}
+ 
+a:hover {
+    color: #f5df9b;
+    text-decoration: underline;
+}
+ 
+a:visited {
+    color: #d9b45b;
+}
+ 
+/* Footer */
+ 
+footer {
+    text-align: center;
+    padding: 35px 15px;
+    color: #c6a04b;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+ 
+/* Mobile */
+ 
+@media (max-width: 700px) {
+    header {
+        padding-top: 45px;
+    }
+ 
+    main {
+        padding: 15px 20px;
+    }
+ 
+    .page-heading {
+        font-size: 28px;
+    }
+ 
+    .toc li {
+        font-size: 17px;
+    }
+ 
+    .toc li .name {
+        white-space: normal;
+    }
+ 
+    .toc li .dots {
+        display: none;
+    }
+ 
+    .toc li .range {
+        margin-left: auto;
+        padding-left: 10px;
+        font-size: 15px;
+    }
+ 
+    .chapter-title {
+        font-size: 22px;
+    }
+ 
+    .article {
+        grid-template-columns: 1fr;
+        gap: 2px;
+    }
+ 
+    .article-no {
+        font-size: 16px;
+        line-height: 1.4;
+    }
+ 
+    .article-text {
+        font-size: 18px;
+    }
+}
+</style>
+</head>
+ 
+<body>
+ 
+<header>
+    <h1 class="newspaper-title">
+        The Fourth Viewpoint (Bolshevik-Leninists)
+    </h1>
+ 
+    <div class="subtitle">
+        Internationalist · Marxist · Leninist
+    </div>
+ 
+    <div class="gold-line"></div>
+</header>
+ 
+<main id="top">
+ 
+    <h2 class="page-heading">CHARTER</h2>
+ 
+    <!-- Table of contents -->
+    <nav class="toc" aria-label="Table of contents">
+        <h2>Contents</h2>
+        <ol>
+            <li><span class="num">I.</span><a class="name" href="#ch1">Our Position</a><span class="dots"></span><span class="range">Arts. 1–4</span></li>
+            <li><span class="num">II.</span><a class="name" href="#ch2">Publication Frequency</a><span class="dots"></span><span class="range">Art. 5</span></li>
+            <li><span class="num">III.</span><a class="name" href="#ch3">Editorial Board</a><span class="dots"></span><span class="range">Arts. 6–9</span></li>
+            <li><span class="num">IV.</span><a class="name" href="#ch4">Editor-in-Chief</a><span class="dots"></span><span class="range">Arts. 10–13</span></li>
+            <li><span class="num">V.</span><a class="name" href="#ch5">Deputy Editor-in-Chief</a><span class="dots"></span><span class="range">Arts. 14–16</span></li>
+            <li><span class="num">VI.</span><a class="name" href="#ch6">Editorial Staff</a><span class="dots"></span><span class="range">Arts. 17–19</span></li>
+            <li><span class="num">VII.</span><a class="name" href="#ch7">Manuscript Review</a><span class="dots"></span><span class="range">Arts. 20–23</span></li>
+        </ol>
+    </nav>
+ 
+    <!-- Chapter I -->
+    <section class="chapter" id="ch1">
+        <h3 class="chapter-title"><span class="num">Chapter I</span>Our Position</h3>
+ 
+        <div class="article">
+            <div class="article-no">Article 1</div>
+            <div class="article-text">Our publication is a left-wing outlet grounded in socialism and Marxism. We firmly advocate for the establishment of the dictatorship of the proletariat, the abolition of private ownership, and the ultimate goal of transitioning toward communism.</div>
+        </div>
+        <div class="article">
+            <div class="article-no">Article 2</div>
+            <div class="article-text">While we maintain a distinct ideological stance, we welcome academic submissions, exchanges, and debates from across the left-wing spectrum. We approach Marxism with a rigorous, scientific attitude and consistently uphold the principles of scientific socialism.</div>
+        </div>
+        <div class="article">
+            <div class="article-no">Article 3</div>
+            <div class="article-text">This publication opposes all anti-communist prejudices and hostility toward the socialist system.</div>
+        </div>
+        <div class="article">
+            <div class="article-no">Article 4</div>
+            <div class="article-text">This publication respects and adheres to the “One China” principle; it further respects, strictly complies with, and supports the “Law of the People's Republic of China on Safeguarding National Security in the Hong Kong Special Administrative Region” as well as the “Basic Law of the Hong Kong Special Administrative Region” and its related legal provisions. Physical publication shall comply with the “Books Registration Ordinance” of Hong Kong.</div>
+        </div>
+        <div class="back"><a href="#top">↑ Contents</a></div>
+    </section>
+ 
+    <!-- Chapter II -->
+    <section class="chapter" id="ch2">
+        <h3 class="chapter-title"><span class="num">Chapter II</span>Publication Frequency</h3>
+ 
+        <div class="article">
+            <div class="article-no">Article 5</div>
+            <div class="article-text">This publication is issued on a quarterly basis.</div>
+        </div>
+        <div class="back"><a href="#top">↑ Contents</a></div>
+    </section>
+ 
+    <!-- Chapter III -->
+    <section class="chapter" id="ch3">
+        <h3 class="chapter-title"><span class="num">Chapter III</span>Editorial Board</h3>
+ 
+        <div class="article">
+            <div class="article-no">Article 6</div>
+            <div class="article-text">The Editorial Board operates under the principle of democratic centralism; it shall hold regular meetings to amend its charter or conduct elections.</div>
+        </div>
+        <div class="article">
+            <div class="article-no">Article 7</div>
+            <div class="article-text">The Editorial Board consists of the Editor-in-Chief, Deputy Editor(s)-in-Chief, other editorial staff, and supplement editors.</div>
+        </div>
+        <div class="article">
+            <div class="article-no">Article 8</div>
+            <div class="article-text">The Editor-in-Chief is elected by the Editorial Board.</div>
+        </div>
+        <div class="article">
+            <div class="article-no">Article 9</div>
+            <div class="article-text">The term of office for the Editor-in-Chief is five years.</div>
+        </div>
+        <div class="back"><a href="#top">↑ Contents</a></div>
+    </section>
+ 
+    <!-- Chapter IV -->
+    <section class="chapter" id="ch4">
+        <h3 class="chapter-title"><span class="num">Chapter IV</span>Editor-in-Chief</h3>
+ 
+        <div class="article">
+            <div class="article-no">Article 10</div>
+            <div class="article-text">The Editor-in-Chief is responsible for final manuscript approval, layout, cover design, and website management.</div>
+        </div>
+        <div class="article">
+            <div class="article-no">Article 11</div>
+            <div class="article-text">The Editor-in-Chief is responsible for coordinating among the various roles within the publication.</div>
+        </div>
+        <div class="article">
+            <div class="article-no">Article 12</div>
+            <div class="article-text">The Editor-in-Chief has the right to contribute content to the publication.</div>
+        </div>
+        <div class="article">
+            <div class="article-no">Article 13</div>
+            <div class="article-text">The Editor-in-Chief is limited to a maximum of two contributions per issue (including content for the supplement).</div>
+        </div>
+        <div class="back"><a href="#top">↑ Contents</a></div>
+    </section>
+ 
+    <!-- Chapter V -->
+    <section class="chapter" id="ch5">
+        <h3 class="chapter-title"><span class="num">Chapter V</span>Deputy Editor-in-Chief</h3>
+ 
+        <div class="article">
+            <div class="article-no">Article 14</div>
+            <div class="article-text">The Deputy Editor-in-Chief is appointed by the Editor-in-Chief.</div>
+        </div>
+        <div class="article">
+            <div class="article-no">Article 15</div>
+            <div class="article-text">The primary responsibilities of the Deputy Editor-in-Chief include conducting the second review of manuscripts and managing operational coordination; the review period for this stage shall not exceed four days.</div>
+        </div>
+        <div class="article">
+            <div class="article-no">Article 16</div>
+            <div class="article-text">The contribution limit for the Deputy Editor-in-Chief per issue is the same as that for the Editor-in-Chief.</div>
+        </div>
+        <div class="back"><a href="#top">↑ Contents</a></div>
+    </section>
+ 
+    <!-- Chapter VI -->
+    <section class="chapter" id="ch6">
+        <h3 class="chapter-title"><span class="num">Chapter VI</span>Editorial Staff</h3>
+ 
+        <div class="article">
+            <div class="article-no">Article 17</div>
+            <div class="article-text">Editorial staff are primarily responsible for proofreading and also undertake a portion of the writing/content creation duties.</div>
+        </div>
+        <div class="article">
+            <div class="article-no">Article 18</div>
+            <div class="article-text">Editorial staff are authorized to conduct the initial review of manuscripts (refer to the specific sections on manuscript review for details).</div>
+        </div>
+        <div class="article">
+            <div class="article-no">Article 19</div>
+            <div class="article-text">Editorial staff are authorized to edit or modify manuscripts; by submitting their work, authors are deemed to have consented to such modifications.</div>
+        </div>
+        <div class="back"><a href="#top">↑ Contents</a></div>
+    </section>
+ 
+    <!-- Chapter VII -->
+    <section class="chapter" id="ch7">
+        <h3 class="chapter-title"><span class="num">Chapter VII</span>Manuscript Review</h3>
+ 
+        <div class="article">
+            <div class="article-no">Article 20</div>
+            <div class="article-text">The review process consists of three stages: initial review, second review, and final approval.</div>
+        </div>
+        <div class="article">
+            <div class="article-no">Article 21</div>
+            <div class="article-text">The total duration for the manuscript review process shall not exceed one month.</div>
+        </div>
+        <div class="article">
+            <div class="article-no">Article 22</div>
+            <div class="article-text">Editorial staff are not required to notify the author upon the completion of the initial review, but they must notify the Deputy Editor-in-Chief to initiate the second review.</div>
+        </div>
+        <div class="article">
+            <div class="article-no">Article 23</div>
+            <div class="article-text">The final decision-making process following the second review shall be completed within no more than three days.</div>
+        </div>
+        <div class="back"><a href="#top">↑ Contents</a></div>
+    </section>
+ 
+</main>
+ 
+<div class="gold-line"></div>
+ 
+<footer>
+    THE FOURTH VIEWPOINT (Bolshevik-Leninists)
+    <p style="margin-top: 12px;">
+        Internationalism · Socialism · Solidarity
+    </p>
+     </p>
+    <a href="./index.html">back to home page</a>
+</footer>
+ 
+</body>
+</html>
