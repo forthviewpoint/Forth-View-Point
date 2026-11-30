@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+ 
+<title>The Fourth Viewpoint (M-L) | About Us</title>
+ 
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ 
+body {
+    background-color: #650909;
+    color: #f0d58a;
+    font-family: "Times New Roman", Georgia, serif;
+    min-height: 100vh;
+}
+ 
+/* Header */
+ 
+header {
+    text-align: center;
+    padding: 65px 20px 30px;
+}
+ 
+.newspaper-title {
+    color: #d9b45b;
+    font-size: clamp(30px, 5vw, 60px);
+    font-weight: bold;
+    letter-spacing: 2px;
+    line-height: 1.2;
+    max-width: 1000px;
+    margin: 0 auto;
+    text-wrap: balance;
+}
+ 
+.subtitle {
+    color: #d9b45b;
+    font-size: 14px;
+    letter-spacing: 4px;
+    margin-top: 18px;
+    text-transform: uppercase;
+}
+ 
+.gold-line {
+    width: 85%;
+    max-width: 1100px;
+    height: 2px;
+    background-color: #c6a04b;
+    margin: 30px auto;
+}
+ 
+/* Main content */
+ 
+main {
+    max-width: 960px;
+    margin: 45px auto;
+    padding: 20px 35px;
+}
+ 
+.page-heading {
+    text-align: center;
+    color: #d9b45b;
+    font-size: 34px;
+    margin-bottom: 45px;
+    letter-spacing: 2px;
+}
+ 
+/* Introduction layout */
+ 
+.introduction {
+    display: flex;
+    align-items: flex-start;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+ 
+.portrait {
+    width: 230px;
+    height: auto;
+    border: 2px solid #c6a04b;
+    padding: 4px;
+    flex-shrink: 0;
+}
+ 
+.intro-text {
+    flex: 1;
+}
+ 
+/* Shared text styles */
+ 
+.block-title {
+    color: #d9b45b;
+    font-size: 24px;
+    letter-spacing: 1px;
+    margin-bottom: 16px;
+}
+ 
+.intro-text p,
+.content p {
+    color: #e8d5ad;
+    font-size: 20px;
+    line-height: 1.8;
+    text-align: left;
+    hyphens: auto;
+    overflow-wrap: break-word;
+}
+ 
+/* Lists */
+ 
+ul.styled {
+    list-style: none;
+}
+ 
+ul.styled li {
+    position: relative;
+    color: #e8d5ad;
+    font-size: 20px;
+    line-height: 1.6;
+    padding-left: 28px;
+    margin-bottom: 10px;
+}
+ 
+ul.styled li::before {
+    content: "◆";
+    position: absolute;
+    left: 0;
+    top: 0.1em;
+    color: #c6a04b;
+    font-size: 0.7em;
+}
+ 
+/* Content blocks */
+ 
+.content {
+    margin: 0 0 40px;
+}
+ 
+.content p + p {
+    margin-top: 16px;
+}
+ 
+.two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+ 
+/* Contact section */
+ 
+.contact {
+    text-align: center;
+    margin: 50px 0 20px;
+    padding: 30px 25px;
+    border-top: 1px solid #c6a04b;
+    border-bottom: 1px solid #c6a04b;
+}
+ 
+.contact h2 {
+    color: #d9b45b;
+    font-size: 25px;
+    letter-spacing: 1px;
+    margin-bottom: 18px;
+}
+ 
+.contact p {
+    font-size: 20px;
+    color: #e8d5ad;
+}
+ 
+.contact p + p {
+    margin-top: 10px;
+}
+ 
+/* Links */
+ 
+a {
+    color: #d9b45b;
+    text-decoration: none;
+}
+ 
+a:hover {
+    color: #f5df9b;
+    text-decoration: underline;
+}
+ 
+a:visited {
+    color: #d9b45b;
+}
+ 
+/* Footer */
+ 
+footer {
+    text-align: center;
+    padding: 35px 15px;
+    color: #c6a04b;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+ 
+/* Mobile */
+ 
+@media (max-width: 800px) {
+    header {
+        padding-top: 45px;
+    }
+ 
+    main {
+        padding: 15px 22px;
+    }
+ 
+    .introduction {
+        flex-direction: column;
+        align-items: center;
+        gap: 28px;
+    }
+ 
+    .portrait {
+        width: 190px;
+    }
+ 
+    .two-col {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+ 
+    .intro-text p,
+    .content p,
+    ul.styled li {
+        font-size: 18px;
+    }
+ 
+    .page-heading {
+        font-size: 28px;
+    }
+}
+</style>
+</head>
+ 
+<body>
+ 
+<header>
+    <h1 class="newspaper-title">
+        The Fourth Viewpoint (Bolshevik-Leninists)
+    </h1>
+ 
+    <div class="subtitle">
+        Internationalist · Marxist · Leninist
+    </div>
+ 
+    <div class="gold-line"></div>
+</header>
+ 
+<main>
+ 
+    <h2 class="page-heading">CALL FOR CONTRIBUTIONS</h2>
+ 
+    <section class="introduction">
+        <img
+            src="./sources/revolution.jpg"
+            alt="Revolutionary Image"
+            class="portrait"
+        >
+ 
+        <div class="intro-text">
+            <h3 class="block-title">We welcome contributions from:</h3>
+            <ul class="styled">
+                <li>Marxist and socialist writers</li>
+                <li>Students and young researchers</li>
+                <li>Workers and trade union activists</li>
+                <li>Historians, economists and political theorists</li>
+                <li>Internationalist contributors from around the world</li>
+            </ul>
+        </div>
+    </section>
+ 
+    <section class="content">
+        <h3 class="block-title">Areas of contribution:</h3>
+        <ul class="styled">
+            <li>Marxist theory and philosophy</li>
+            <li>Political economy and capitalism</li>
+            <li>The labor movement and workers' struggles</li>
+            <li>Class struggle and labor movements in Latin America and Europe</li>
+            <li>Book reviews and theoretical debates</li>
+        </ul>
+    </section>
+ 
+    <section class="content">
+        <h3 class="block-title">Submission guidelines:</h3>
+        <p>
+            Submissions should be between 800 and 4,000 words in length and provided in DOCX, ODT,
+            or Google Docs format. We encourage the inclusion of reliable sources.
+        </p>
+        <p>
+            While English is the preferred language, submissions in other languages are also welcome.
+        </p>
+        <p>
+            We welcome original work; if a submission is not original, you must obtain
+            authorization for its republication.
+        </p>
+    </section>
+ 
+    <section class="contact">
+        <h2>CONTACT &amp; SUBMISSIONS</h2>
+ 
+        <p>Please get in touch regarding submissions:</p>
+ 
+        <p>
+            <a href="mailto:infoforthviewpoint@proton.me">infoforthviewpoint@proton.me</a>
+        </p>
+    </section>
+ 
+</main>
+ 
+<div class="gold-line"></div>
+ 
+<footer>
+    THE FOURTH VIEWPOINT (Bolshevik-Leninists)
+    <p style="margin-top: 12px;">
+        Internationalism · Socialism · Solidarity
+    </p>
+</footer>
+ 
+</body>
+</html>
